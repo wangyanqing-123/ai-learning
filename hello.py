@@ -1,0 +1,7 @@
+name=input("你叫什么名字？")
+age=input("你今年多少岁？")
+reason=input("你为什么学 AI？")
+print(f"你好,{name}!")
+print(f"你今年{age}岁,正在学习Python。")
+print("这是你的第一个Python程序。")
+print(f"你说你学AI是因为：{reason}")
